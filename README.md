@@ -9,7 +9,7 @@
 J’aime comprendre ce que racontent les données et les transformer en informations utiles à la décision.
 
 J’utilise principalement Python, SQL et Power BI pour explorer et structurer les données, construire des indicateurs et restituer les résultats. Ma formation me permet également d’aller jusqu’à la modélisation statistique et au Machine Learning.
-***
+
 
 ## CE QUE JE PEUX APPORTER
 
