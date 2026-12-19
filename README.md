@@ -1,6 +1,6 @@
 # Data Science & Analytics
 
-**Recherche de stage dans la data • 6 mois • Disponible à partir de décembre 2026 • Île-de-France**
+**Île-de-France**
 
 [Me contacter](mailto:vplusquellec.data@gmail.com)
 ·
@@ -113,7 +113,7 @@ Réalisation d’une analyse statistique et prédictive sur des données de gran
 ## MES FORMATIONS DATA
 
 **MASTER TRIED (Traitement de l’Information et Exploitation des Données)**  
-2024-2026 | CNAM Paris, co-habilitation Paris-Saclay
+2024-2027 | CNAM Paris, co-habilitation Paris-Saclay
 
 **ML-PRO**  
 2026-En cours | Machine Learnia
